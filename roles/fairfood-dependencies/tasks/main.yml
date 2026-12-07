@@ -35,6 +35,8 @@
     - libmariadb-dev
     # For mimemagic / paperclip
     - shared-mime-info
+    # For backups
+    - rclone
     # Automated security updates
     - unattended-upgrades
     state: "present"
