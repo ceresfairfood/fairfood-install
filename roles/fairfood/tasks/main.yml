@@ -73,7 +73,6 @@
     dest: "{{ current_path }}/public"
     group: www-data
     mode: g=xs # setgid to ensure new files are owned by this group
-    recurse: true
 
 - name: Install configuration files
   template:
