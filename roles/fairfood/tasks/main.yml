@@ -4,7 +4,7 @@
 - name: Set umask to prevent access by other users
   lineinfile:
     dest: "~/.bash_profile"
-    line: 'umask 007 # Clear the permissions on new files for others'
+    line: 'umask 027 # No write for group and nothing for others.'
     state: present
     create: yes
 
@@ -73,7 +73,6 @@
     dest: "{{ current_path }}/public"
     group: www-data
     mode: g=xs # setgid to ensure new files are owned by this group
-    recurse: true
 
 - name: Install configuration files
   template:
