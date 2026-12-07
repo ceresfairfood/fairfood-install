@@ -4,7 +4,7 @@
 - name: Set umask to prevent access by other users
   lineinfile:
     dest: "~/.bash_profile"
-    line: 'umask 007 # Clear the permissions on new files for others'
+    line: 'umask 027 # No write for group and nothing for others.'
     state: present
     create: yes
 
